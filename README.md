@@ -1,0 +1,2 @@
+# Fake-Image-Detection-
+This system uses machine learning to detect whether an image is real or fake. It analyzes patterns and features in images to classify them as real or manipulated. Users can upload images, and the system quickly identifies potential deepfakes or altered content.
